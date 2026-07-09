@@ -37,7 +37,7 @@ flakes enabled.
 ```sh
 nix run github:Synthesizer-repair/emxp-nix                # transient
 nix profile install github:Synthesizer-repair/emxp-nix    # resident
-nix build .#                                              # artifact
+nix build                                                 # artifact
 ```
 
 home-manager:
@@ -45,7 +45,7 @@ home-manager:
 ```nix
 inputs.emxp-nix.url = "github:Synthesizer-repair/emxp-nix";
 # ...
-home.packages = [ inputs.emxp-nix.packages.x86_64-linux.defiault ];
+home.packages = [ inputs.emxp-nix.packages.x86_64-linux.default ];
 ```
 
 NixOS, system-wide:
